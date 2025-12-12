@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Castaway - Podcast</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,700;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__nav">
+        <a href="#"
+          ><img
+            src="img/logo/logo.svg"
+            alt="Castaway Podcast"
+            class="header__logo"
+        /></a>
+        <nav class="nav">
+          <ul class="header__nav-list">
+            <li class="header__nav-item">
+              <a href="#" class="active">Home</a>
+            </li>
+            <li class="header__nav-item"><a href="#">Episodes</a></li>
+            <li class="header__nav-item"><a href="#">About</a></li>
+            <li class="header__nav-item"><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="container">
+        <div class="header__content">
+          <div class="header__content-img">
+            <img
+              src="img/main/JacobPaulaner1.png"
+              alt="Jacob Paulaner, podcast host"
+            />
+          </div>
+          <div class="header__content-main">
+            <h1 class="header__title">
+              Take your podcast to the
+              <span class="underlined">next</span>
+              <span class="bold">level</span>
+            </h1>
+            <div class="music-platforms">
+              <p class="music-platforms__title">Listen on</p>
+              <ul class="music-platforms__list">
+                <li>
+                  <a href="#"
+                    ><img src="img/musicPlatforms/platform5.svg" alt="Spotify"
+                  /></a>
+                </li>
+                <li>
+                  <a href="#"
+                    ><img
+                      src="img/musicPlatforms/platform1.svg"
+                      alt="Apple Podcasts"
+                  /></a>
+                </li>
+                <li>
+                  <a href="#"
+                    ><img
+                      src="img/musicPlatforms/platform3.svg"
+                      alt="Google Podcasts"
+                  /></a>
+                </li>
+                <li>
+                  <a href="#"
+                    ><img
+                      src="img/musicPlatforms/platform2.svg"
+                      alt="Pocket Casts"
+                  /></a>
+                </li>
+                <li>
+                  <a href="#"
+                    ><img src="img/musicPlatforms/platform4.svg" alt="Overcast"
+                  /></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="episodes">
+        <div class="container">
+          <div class="episodes__header">
+            <h2>Latest episodes</h2>
+            <button class="btn-view-all">View all episodes</button>
+          </div>
+
+          <div class="episodes-grid">
+            <article class="episode-card">
+              <img src="img/main/audio-gear.png" alt="Audio gear equipment" />
+              <div class="episode-content">
+                <span class="episode-tag">Gear</span>
+                <span class="episode-number">Episode 3</span>
+                <h3>Should you get outboard audio gear?</h3>
+                <p>
+                  Is hardware really worth it when it comes to podcasting? The
+                  answer is...it depends.
+                </p>
+                <button class="btn-episode">View Episode Details</button>
+              </div>
+            </article>
+
+            <article class="episode-card">
+              <img src="img/main/mic.png" alt="Microphone" />
+              <div class="episode-content">
+                <span class="episode-tag">Tips & Tricks</span>
+                <span class="episode-number">Episode 2</span>
+                <h3>Mic tricks to take you to the next level</h3>
+                <p>
+                  Stop rolling with those default settings on your mic. These
+                  small tweaks will take you from sounding good to great.
+                </p>
+                <button class="btn-episode">View Episode Details</button>
+              </div>
+            </article>
+
+            <article class="episode-card">
+              <img src="img/main/podcaster.png" alt="Podcaster" />
+              <div class="episode-content">
+                <span class="episode-tag">Gear</span>
+                <span class="episode-number">Episode 1</span>
+                <h3>The best microphone under $200</h3>
+                <p>
+                  With so many microphones on the market, how are you supposed
+                  to know what's the best?
+                </p>
+                <button class="btn-episode">View Episode Details</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="host">
+        <div class="container">
+          <div class="host-content">
+            <div class="host-info">
+              <div class="host-arrow-container arrow-animation">
+                <img src="img/icons/arrow.svg" alt="Arrow" class="host-arrow" />
+              </div>
+              <span class="host-label">Meet your host</span>
+              <h2>Jacob Paulaner</h2>
+              <p>
+                Jacob has a background in audio engineering, and has been
+                podcasting since the early days.
+              </p>
+              <p>
+                He's here to help you level up your game by sharing everything
+                he's learned along the way.
+              </p>
+            </div>
+            <div class="host-image">
+              <img
+                src="img/main/JacobPaulaner2.png"
+                alt="Jacob Paulaner portrait"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="newsletter">
+        <div class="container">
+          <div class="newsletter-content">
+            <div class="newsletter-text">
+              <span>Email Newsletter</span>
+              <h2>Subscribe for updates</h2>
+            </div>
+            <form class="newsletter-form">
+              <input type="text" placeholder="Name" required />
+              <input type="email" placeholder="Email" required />
+              <button type="submit">Submit</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials">
+        <div class="container">
+          <div class="testimonials-grid">
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>I can't recommend this podcast enough</p>
+              <span class="author">Betty Lacey</span>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>Jacob is the best in the business</p>
+              <span class="author">Adam Driver</span>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>A wealth of audio knowledge</p>
+              <span class="author">Marcus Brown</span>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>Every episode is a gem!</p>
+              <span class="author">Jessica Knowl</span>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>Whoa whoa, let me take some notes!</p>
+              <span class="author">Scott Adams</span>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>I've upped my game considerably since I started listening</p>
+              <span class="author">Steven Blast</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__row">
+          <div class="footer__header">
+            <a href="#!"
+              ><img
+                src="img/logo/logo.svg"
+                alt="Castaway Podcast"
+                class="footer__logo"
+            /></a>
+            <ul class="footer__socials-list">
+              <li class="footer__social-item">
+                <a href="#!"
+                  ><img src="img/socials/social1.svg" alt="Instagram"
+                /></a>
+              </li>
+              <li class="footer__social-item">
+                <a href="#!"
+                  ><img src="img/socials/social3.svg" alt="Facebook"
+                /></a>
+              </li>
+              <li class="footer__social-item">
+                <a href="#!"
+                  ><img src="img/socials/social2.svg" alt="Twitter"
+                /></a>
+              </li>
+            </ul>
+          </div>
+
+          <nav class="footer__nav">
+            <ul class="footer__nav-list">
+              <li class="footer__nav-item"><a href="#!">Home</a></li>
+              <li class="footer__nav-item"><a href="#!">About</a></li>
+              <li class="footer__nav-item"><a href="#!">Episodes</a></li>
+              <li class="footer__nav-item"><a href="#!">Contact</a></li>
+            </ul>
+            <ul class="footer__nav-list">
+              <li class="footer__nav-item"><a href="#!">Style Guide</a></li>
+              <li class="footer__nav-item"><a href="#!">Instructions</a></li>
+              <li class="footer__nav-item"><a href="#!">Changelog</a></li>
+              <li class="footer__nav-item"><a href="#!">Credit</a></li>
+              <li class="footer__nav-item">
+                <a href="#!">Powered by Webflow</a>
+              </li>
+              <li class="footer__nav-item"><a href="#!">Licenses</a></li>
+            </ul>
+
+            <ul class="music-platforms__list">
+              <li class="music-platforms__item">
+                <a href="#!"
+                  ><img src="img/musicPlatforms/platform5.svg" alt="Spotify"
+                /></a>
+              </li>
+              <li class="music-platforms__item">
+                <a href="#!"
+                  ><img
+                    src="img/musicPlatforms/platform1.svg"
+                    alt="Apple Podcasts"
+                /></a>
+              </li>
+              <li class="music-platforms__item">
+                <a href="#!"
+                  ><img
+                    src="img/musicPlatforms/platform3.svg"
+                    alt="Google Podcasts"
+                /></a>
+              </li>
+              <li class="music-platforms__item">
+                <a href="#!"
+                  ><img
+                    src="img/musicPlatforms/platform2.svg"
+                    alt="Pocket Casts"
+                /></a>
+              </li>
+              <li class="music-platforms__item">
+                <a href="#!"
+                  ><img src="img/musicPlatforms/platform4.svg" alt="Overcast"
+                /></a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </footer>
+  </body>
+  <script src="js/script.js"></script>
+</html>
